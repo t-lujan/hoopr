@@ -1,79 +1,71 @@
 {
- "updated": "2026-12-10T00:50:28+00:00",
+ "updated": "2026-12-11T03:20:16+00:00",
  "version": 2,
  "version_since": "2026-10-30T05:33:40+00:00",
  "break_even": 0.5238,
  "since": "2026-10-30",
- "until": "2026-12-08",
+ "until": "2026-12-10",
  "overall": {
-  "w": 1562,
-  "l": 1496,
+  "w": 1605,
+  "l": 1532,
   "p": 0,
-  "win_pct": 0.5108,
-  "units": -119.6
+  "win_pct": 0.5116,
+  "units": -117.99
  },
  "base_model": {
-  "w": 1562,
-  "l": 1496,
+  "w": 1605,
+  "l": 1532,
   "p": 0,
-  "win_pct": 0.5108,
-  "units": -119.6
+  "win_pct": 0.5116,
+  "units": -117.99
  },
  "by_confidence": {
   "Coin flip": {
-   "w": 582,
-   "l": 628,
+   "w": 604,
+   "l": 640,
    "p": 0,
-   "win_pct": 0.481,
-   "units": -111.93
+   "win_pct": 0.4855,
+   "units": -104.59
   },
   "Lean": {
-   "w": 603,
-   "l": 561,
+   "w": 618,
+   "l": 581,
    "p": 0,
-   "win_pct": 0.518,
-   "units": -30.83
+   "win_pct": 0.5154,
+   "units": -37.36
   },
   "Moderate": {
-   "w": 330,
-   "l": 256,
+   "w": 334,
+   "l": 260,
    "p": 0,
-   "win_pct": 0.5631,
-   "units": 32.49
+   "win_pct": 0.5623,
+   "units": 31.68
   },
   "Strong": {
-   "w": 47,
+   "w": 49,
    "l": 51,
    "p": 0,
-   "win_pct": 0.4796,
-   "units": -9.34
+   "win_pct": 0.49,
+   "units": -7.71
   }
  },
  "by_side": {
   "OVER": {
-   "w": 479,
-   "l": 519,
+   "w": 490,
+   "l": 535,
    "p": 0,
-   "win_pct": 0.48,
-   "units": -98.2
+   "win_pct": 0.478,
+   "units": -104.69
   },
   "UNDER": {
-   "w": 1083,
-   "l": 977,
+   "w": 1115,
+   "l": 997,
    "p": 0,
-   "win_pct": 0.5257,
-   "units": -21.4
+   "win_pct": 0.5279,
+   "units": -13.29
   }
  },
  "by_day": [
-  {
-   "day": "2026-11-22",
-   "w": 51,
-   "l": 31,
-   "p": 0,
-   "win_pct": 0.622,
-   "units": 14.21
-  },
   {
    "day": "2026-11-23",
    "w": 15,
@@ -177,40 +169,917 @@
    "p": 0,
    "win_pct": 0.5,
    "units": -1.57
+  },
+  {
+   "day": "2026-12-10",
+   "w": 43,
+   "l": 36,
+   "p": 0,
+   "win_pct": 0.5443,
+   "units": 1.62
   }
  ],
  "calibration": [
   {
    "lo": 0.5,
    "hi": 0.53,
-   "n": 1205,
-   "predicted": 0.5147,
-   "actual": 0.4813
+   "n": 1239,
+   "predicted": 0.5146,
+   "actual": 0.4859
   },
   {
    "lo": 0.53,
    "hi": 0.57,
-   "n": 1167,
-   "predicted": 0.5476,
-   "actual": 0.5167
+   "n": 1202,
+   "predicted": 0.5475,
+   "actual": 0.5141
   },
   {
    "lo": 0.57,
    "hi": 0.62,
-   "n": 548,
-   "predicted": 0.5903,
-   "actual": 0.5639
+   "n": 556,
+   "predicted": 0.5902,
+   "actual": 0.5629
   },
   {
    "lo": 0.62,
    "hi": 1.0,
-   "n": 138,
-   "predicted": 0.6471,
-   "actual": 0.5072
+   "n": 140,
+   "predicted": 0.647,
+   "actual": 0.5143
   }
  ],
- "pending": 0,
+ "pending": 92,
  "picks": [
+  {
+   "day": "2026-12-10",
+   "player": "Zion Williamson",
+   "team": "NO",
+   "opp": "BKN",
+   "line": 22.5,
+   "pick": "OVER",
+   "conf": "Lean",
+   "pts": 31.0,
+   "won": true
+  },
+  {
+   "day": "2026-12-10",
+   "player": "Yves Missi",
+   "team": "NO",
+   "opp": "BKN",
+   "line": 4.5,
+   "pick": "UNDER",
+   "conf": "Moderate",
+   "pts": 7.0,
+   "won": false
+  },
+  {
+   "day": "2026-12-10",
+   "player": "Trey Murphy III",
+   "team": "NO",
+   "opp": "BKN",
+   "line": 16.5,
+   "pick": "OVER",
+   "conf": "Coin flip",
+   "pts": 22.0,
+   "won": true
+  },
+  {
+   "day": "2026-12-10",
+   "player": "Sam Merrill",
+   "team": "CLE",
+   "opp": "MIA",
+   "line": 7.5,
+   "pick": "UNDER",
+   "conf": "Lean",
+   "pts": 4.0,
+   "won": true
+  },
+  {
+   "day": "2026-12-10",
+   "player": "Saddiq Bey",
+   "team": "NO",
+   "opp": "BKN",
+   "line": 12.5,
+   "pick": "UNDER",
+   "conf": "Coin flip",
+   "pts": 11.0,
+   "won": true
+  },
+  {
+   "day": "2026-12-10",
+   "player": "Peyton Watson",
+   "team": "CLE",
+   "opp": "MIA",
+   "line": 11.5,
+   "pick": "UNDER",
+   "conf": "Coin flip",
+   "pts": 2.0,
+   "won": true
+  },
+  {
+   "day": "2026-12-10",
+   "player": "Pelle Larsson",
+   "team": "MIA",
+   "opp": "CLE",
+   "line": 11.5,
+   "pick": "OVER",
+   "conf": "Coin flip",
+   "pts": 10.0,
+   "won": false
+  },
+  {
+   "day": "2026-12-10",
+   "player": "Noah Clowney",
+   "team": "BKN",
+   "opp": "NO",
+   "line": 9.5,
+   "pick": "UNDER",
+   "conf": "Lean",
+   "pts": 9.0,
+   "won": true
+  },
+  {
+   "day": "2026-12-10",
+   "player": "Mikel Brown Jr.",
+   "team": "BKN",
+   "opp": "NO",
+   "line": 15.5,
+   "pick": "UNDER",
+   "conf": "Lean",
+   "pts": 29.0,
+   "won": false
+  },
+  {
+   "day": "2026-12-10",
+   "player": "Michael Porter Jr.",
+   "team": "BKN",
+   "opp": "NO",
+   "line": 22.5,
+   "pick": "OVER",
+   "conf": "Coin flip",
+   "pts": 21.0,
+   "won": false
+  },
+  {
+   "day": "2026-12-10",
+   "player": "Klay Thompson",
+   "team": "MIA",
+   "opp": "CLE",
+   "line": 14.5,
+   "pick": "UNDER",
+   "conf": "Lean",
+   "pts": 12.0,
+   "won": true
+  },
+  {
+   "day": "2026-12-10",
+   "player": "Keon Ellis",
+   "team": "BKN",
+   "opp": "NO",
+   "line": 5.5,
+   "pick": "UNDER",
+   "conf": "Coin flip",
+   "pts": 0.0,
+   "won": true
+  },
+  {
+   "day": "2026-12-10",
+   "player": "Julius Randle",
+   "team": "BKN",
+   "opp": "NO",
+   "line": 23.5,
+   "pick": "UNDER",
+   "conf": "Lean",
+   "pts": 32.0,
+   "won": false
+  },
+  {
+   "day": "2026-12-10",
+   "player": "Jeremiah Fears",
+   "team": "NO",
+   "opp": "BKN",
+   "line": 15.5,
+   "pick": "UNDER",
+   "conf": "Coin flip",
+   "pts": 4.0,
+   "won": true
+  },
+  {
+   "day": "2026-12-10",
+   "player": "Jaylon Tyson",
+   "team": "CLE",
+   "opp": "MIA",
+   "line": 7.5,
+   "pick": "UNDER",
+   "conf": "Lean",
+   "pts": 10.0,
+   "won": false
+  },
+  {
+   "day": "2026-12-10",
+   "player": "Jarrett Allen",
+   "team": "CLE",
+   "opp": "MIA",
+   "line": 12.5,
+   "pick": "OVER",
+   "conf": "Lean",
+   "pts": 7.0,
+   "won": false
+  },
+  {
+   "day": "2026-12-10",
+   "player": "James Harden",
+   "team": "CLE",
+   "opp": "MIA",
+   "line": 18.5,
+   "pick": "UNDER",
+   "conf": "Lean",
+   "pts": 20.0,
+   "won": false
+  },
+  {
+   "day": "2026-12-10",
+   "player": "Jalen Green",
+   "team": "NO",
+   "opp": "BKN",
+   "line": 13.5,
+   "pick": "UNDER",
+   "conf": "Lean",
+   "pts": 12.0,
+   "won": true
+  },
+  {
+   "day": "2026-12-10",
+   "player": "Herbert Jones",
+   "team": "NO",
+   "opp": "BKN",
+   "line": 5.5,
+   "pick": "UNDER",
+   "conf": "Coin flip",
+   "pts": 3.0,
+   "won": true
+  },
+  {
+   "day": "2026-12-10",
+   "player": "Giannis Antetokounmpo",
+   "team": "MIA",
+   "opp": "CLE",
+   "line": 28.5,
+   "pick": "OVER",
+   "conf": "Lean",
+   "pts": 21.0,
+   "won": false
+  },
+  {
+   "day": "2026-12-10",
+   "player": "Egor Demin",
+   "team": "BKN",
+   "opp": "NO",
+   "line": 9.5,
+   "pick": "UNDER",
+   "conf": "Moderate",
+   "pts": 5.0,
+   "won": true
+  },
+  {
+   "day": "2026-12-10",
+   "player": "Donovan Mitchell",
+   "team": "CLE",
+   "opp": "MIA",
+   "line": 25.5,
+   "pick": "UNDER",
+   "conf": "Coin flip",
+   "pts": 20.0,
+   "won": true
+  },
+  {
+   "day": "2026-12-10",
+   "player": "Derik Queen",
+   "team": "NO",
+   "opp": "BKN",
+   "line": 9.5,
+   "pick": "UNDER",
+   "conf": "Moderate",
+   "pts": 14.0,
+   "won": false
+  },
+  {
+   "day": "2026-12-10",
+   "player": "Day'Ron Sharpe",
+   "team": "BKN",
+   "opp": "NO",
+   "line": 11.5,
+   "pick": "UNDER",
+   "conf": "Moderate",
+   "pts": 2.0,
+   "won": true
+  },
+  {
+   "day": "2026-12-10",
+   "player": "Davion Mitchell",
+   "team": "MIA",
+   "opp": "CLE",
+   "line": 15.5,
+   "pick": "UNDER",
+   "conf": "Coin flip",
+   "pts": 7.0,
+   "won": true
+  },
+  {
+   "day": "2026-12-10",
+   "player": "Danny Wolf",
+   "team": "BKN",
+   "opp": "NO",
+   "line": 8.5,
+   "pick": "UNDER",
+   "conf": "Coin flip",
+   "pts": 21.0,
+   "won": false
+  },
+  {
+   "day": "2026-12-10",
+   "player": "Bam Adebayo",
+   "team": "MIA",
+   "opp": "CLE",
+   "line": 20.5,
+   "pick": "UNDER",
+   "conf": "Coin flip",
+   "pts": 20.0,
+   "won": true
+  },
+  {
+   "day": "2026-12-10",
+   "player": "Wendell Carter Jr.",
+   "team": "ORL",
+   "opp": "CHI",
+   "line": 11.5,
+   "pick": "UNDER",
+   "conf": "Moderate",
+   "pts": 18.0,
+   "won": false
+  },
+  {
+   "day": "2026-12-10",
+   "player": "VJ Edgecombe",
+   "team": "PHI",
+   "opp": "DET",
+   "line": 12.5,
+   "pick": "UNDER",
+   "conf": "Coin flip",
+   "pts": 7.0,
+   "won": true
+  },
+  {
+   "day": "2026-12-10",
+   "player": "Tyrese Maxey",
+   "team": "PHI",
+   "opp": "DET",
+   "line": 23.5,
+   "pick": "OVER",
+   "conf": "Lean",
+   "pts": 19.0,
+   "won": false
+  },
+  {
+   "day": "2026-12-10",
+   "player": "Tyrese Haliburton",
+   "team": "IND",
+   "opp": "WSH",
+   "line": 15.5,
+   "pick": "OVER",
+   "conf": "Moderate",
+   "pts": 14.0,
+   "won": false
+  },
+  {
+   "day": "2026-12-10",
+   "player": "Tristan da Silva",
+   "team": "ORL",
+   "opp": "CHI",
+   "line": 11.5,
+   "pick": "OVER",
+   "conf": "Lean",
+   "pts": 5.0,
+   "won": false
+  },
+  {
+   "day": "2026-12-10",
+   "player": "Tre Jones",
+   "team": "CHI",
+   "opp": "ORL",
+   "line": 10.5,
+   "pick": "UNDER",
+   "conf": "Coin flip",
+   "pts": 17.0,
+   "won": false
+  },
+  {
+   "day": "2026-12-10",
+   "player": "Trae Young",
+   "team": "WSH",
+   "opp": "IND",
+   "line": 15.5,
+   "pick": "OVER",
+   "conf": "Coin flip",
+   "pts": 26.0,
+   "won": true
+  },
+  {
+   "day": "2026-12-10",
+   "player": "Pascal Siakam",
+   "team": "IND",
+   "opp": "WSH",
+   "line": 21.5,
+   "pick": "OVER",
+   "conf": "Lean",
+   "pts": 20.0,
+   "won": false
+  },
+  {
+   "day": "2026-12-10",
+   "player": "Obi Toppin",
+   "team": "IND",
+   "opp": "WSH",
+   "line": 9.5,
+   "pick": "OVER",
+   "conf": "Coin flip",
+   "pts": 9.0,
+   "won": false
+  },
+  {
+   "day": "2026-12-10",
+   "player": "Norman Powell",
+   "team": "CHI",
+   "opp": "ORL",
+   "line": 16.5,
+   "pick": "OVER",
+   "conf": "Coin flip",
+   "pts": 14.0,
+   "won": false
+  },
+  {
+   "day": "2026-12-10",
+   "player": "Nic Claxton",
+   "team": "CHI",
+   "opp": "ORL",
+   "line": 5.5,
+   "pick": "OVER",
+   "conf": "Lean",
+   "pts": 5.0,
+   "won": false
+  },
+  {
+   "day": "2026-12-10",
+   "player": "Naz Reid",
+   "team": "CHA",
+   "opp": "NY",
+   "line": 15.5,
+   "pick": "OVER",
+   "conf": "Coin flip",
+   "pts": 22.0,
+   "won": true
+  },
+  {
+   "day": "2026-12-10",
+   "player": "Moussa Diabate",
+   "team": "CHA",
+   "opp": "NY",
+   "line": 8.5,
+   "pick": "UNDER",
+   "conf": "Coin flip",
+   "pts": 15.0,
+   "won": false
+  },
+  {
+   "day": "2026-12-10",
+   "player": "Mikal Bridges",
+   "team": "NY",
+   "opp": "CHA",
+   "line": 12.5,
+   "pick": "UNDER",
+   "conf": "Lean",
+   "pts": 20.0,
+   "won": false
+  },
+  {
+   "day": "2026-12-10",
+   "player": "Matas Buzelis",
+   "team": "CHI",
+   "opp": "ORL",
+   "line": 15.5,
+   "pick": "OVER",
+   "conf": "Coin flip",
+   "pts": 10.0,
+   "won": false
+  },
+  {
+   "day": "2026-12-10",
+   "player": "LeBron James",
+   "team": "PHI",
+   "opp": "DET",
+   "line": 17.5,
+   "pick": "OVER",
+   "conf": "Coin flip",
+   "pts": 12.0,
+   "won": false
+  },
+  {
+   "day": "2026-12-10",
+   "player": "Landry Shamet",
+   "team": "NY",
+   "opp": "CHA",
+   "line": 11.5,
+   "pick": "UNDER",
+   "conf": "Lean",
+   "pts": 15.0,
+   "won": false
+  },
+  {
+   "day": "2026-12-10",
+   "player": "Kyshawn George",
+   "team": "WSH",
+   "opp": "IND",
+   "line": 15.5,
+   "pick": "UNDER",
+   "conf": "Coin flip",
+   "pts": 17.0,
+   "won": false
+  },
+  {
+   "day": "2026-12-10",
+   "player": "Kevin Huerter",
+   "team": "DET",
+   "opp": "PHI",
+   "line": 10.5,
+   "pick": "UNDER",
+   "conf": "Moderate",
+   "pts": 9.0,
+   "won": true
+  },
+  {
+   "day": "2026-12-10",
+   "player": "Kentavious Caldwell-Pope",
+   "team": "PHI",
+   "opp": "DET",
+   "line": 5.5,
+   "pick": "UNDER",
+   "conf": "Lean",
+   "pts": 3.0,
+   "won": true
+  },
+  {
+   "day": "2026-12-10",
+   "player": "Kelly Oubre Jr.",
+   "team": "IND",
+   "opp": "WSH",
+   "line": 11.5,
+   "pick": "OVER",
+   "conf": "Strong",
+   "pts": 14.0,
+   "won": true
+  },
+  {
+   "day": "2026-12-10",
+   "player": "Karl-Anthony Towns",
+   "team": "NY",
+   "opp": "CHA",
+   "line": 20.5,
+   "pick": "OVER",
+   "conf": "Lean",
+   "pts": 33.0,
+   "won": true
+  },
+  {
+   "day": "2026-12-10",
+   "player": "Josh Hart",
+   "team": "NY",
+   "opp": "CHA",
+   "line": 9.5,
+   "pick": "UNDER",
+   "conf": "Lean",
+   "pts": 11.0,
+   "won": false
+  },
+  {
+   "day": "2026-12-10",
+   "player": "Josh Giddey",
+   "team": "CHI",
+   "opp": "ORL",
+   "line": 10.5,
+   "pick": "UNDER",
+   "conf": "Lean",
+   "pts": 18.0,
+   "won": false
+  },
+  {
+   "day": "2026-12-10",
+   "player": "John Collins",
+   "team": "DET",
+   "opp": "PHI",
+   "line": 13.5,
+   "pick": "UNDER",
+   "conf": "Lean",
+   "pts": 18.0,
+   "won": false
+  },
+  {
+   "day": "2026-12-10",
+   "player": "Joel Embiid",
+   "team": "PHI",
+   "opp": "DET",
+   "line": 23.5,
+   "pick": "OVER",
+   "conf": "Coin flip",
+   "pts": 14.0,
+   "won": false
+  },
+  {
+   "day": "2026-12-10",
+   "player": "Jalen Suggs",
+   "team": "ORL",
+   "opp": "CHI",
+   "line": 11.5,
+   "pick": "UNDER",
+   "conf": "Lean",
+   "pts": 3.0,
+   "won": true
+  },
+  {
+   "day": "2026-12-10",
+   "player": "Jalen Smith",
+   "team": "CHI",
+   "opp": "ORL",
+   "line": 12.5,
+   "pick": "OVER",
+   "conf": "Lean",
+   "pts": 14.0,
+   "won": true
+  },
+  {
+   "day": "2026-12-10",
+   "player": "Jalen Brunson",
+   "team": "NY",
+   "opp": "CHA",
+   "line": 27.5,
+   "pick": "UNDER",
+   "conf": "Lean",
+   "pts": 22.0,
+   "won": true
+  },
+  {
+   "day": "2026-12-10",
+   "player": "Ivica Zubac",
+   "team": "IND",
+   "opp": "WSH",
+   "line": 11.5,
+   "pick": "OVER",
+   "conf": "Coin flip",
+   "pts": 14.0,
+   "won": true
+  },
+  {
+   "day": "2026-12-10",
+   "player": "Isaiah Joe",
+   "team": "DET",
+   "opp": "PHI",
+   "line": 16.5,
+   "pick": "UNDER",
+   "conf": "Coin flip",
+   "pts": 12.0,
+   "won": true
+  },
+  {
+   "day": "2026-12-10",
+   "player": "Isaac Okoro",
+   "team": "CHI",
+   "opp": "ORL",
+   "line": 6.5,
+   "pick": "UNDER",
+   "conf": "Coin flip",
+   "pts": 9.0,
+   "won": false
+  },
+  {
+   "day": "2026-12-10",
+   "player": "Grayson Allen",
+   "team": "CHA",
+   "opp": "NY",
+   "line": 11.5,
+   "pick": "UNDER",
+   "conf": "Lean",
+   "pts": 15.0,
+   "won": false
+  },
+  {
+   "day": "2026-12-10",
+   "player": "Grant Williams",
+   "team": "CHA",
+   "opp": "NY",
+   "line": 6.5,
+   "pick": "OVER",
+   "conf": "Lean",
+   "pts": 11.0,
+   "won": true
+  },
+  {
+   "day": "2026-12-10",
+   "player": "Goga Bitadze",
+   "team": "ORL",
+   "opp": "CHI",
+   "line": 7.5,
+   "pick": "UNDER",
+   "conf": "Strong",
+   "pts": 6.0,
+   "won": true
+  },
+  {
+   "day": "2026-12-10",
+   "player": "Franz Wagner",
+   "team": "ORL",
+   "opp": "CHI",
+   "line": 27.5,
+   "pick": "UNDER",
+   "conf": "Lean",
+   "pts": 21.0,
+   "won": true
+  },
+  {
+   "day": "2026-12-10",
+   "player": "Duncan Robinson",
+   "team": "DET",
+   "opp": "PHI",
+   "line": 13.5,
+   "pick": "UNDER",
+   "conf": "Lean",
+   "pts": 15.0,
+   "won": false
+  },
+  {
+   "day": "2026-12-10",
+   "player": "Dominick Barlow",
+   "team": "PHI",
+   "opp": "DET",
+   "line": 7.5,
+   "pick": "OVER",
+   "conf": "Coin flip",
+   "pts": 12.0,
+   "won": true
+  },
+  {
+   "day": "2026-12-10",
+   "player": "Desmond Bane",
+   "team": "ORL",
+   "opp": "CHI",
+   "line": 19.5,
+   "pick": "OVER",
+   "conf": "Lean",
+   "pts": 19.0,
+   "won": false
+  },
+  {
+   "day": "2026-12-10",
+   "player": "Dennis Schroder",
+   "team": "CHA",
+   "opp": "NY",
+   "line": 7.5,
+   "pick": "UNDER",
+   "conf": "Moderate",
+   "pts": 1.0,
+   "won": true
+  },
+  {
+   "day": "2026-12-10",
+   "player": "Daniss Jenkins",
+   "team": "DET",
+   "opp": "PHI",
+   "line": 15.5,
+   "pick": "UNDER",
+   "conf": "Lean",
+   "pts": 20.0,
+   "won": false
+  },
+  {
+   "day": "2026-12-10",
+   "player": "Coby White",
+   "team": "CHA",
+   "opp": "NY",
+   "line": 19.5,
+   "pick": "OVER",
+   "conf": "Coin flip",
+   "pts": 21.0,
+   "won": true
+  },
+  {
+   "day": "2026-12-10",
+   "player": "Brandon Miller",
+   "team": "CHA",
+   "opp": "NY",
+   "line": 18.5,
+   "pick": "UNDER",
+   "conf": "Coin flip",
+   "pts": 11.0,
+   "won": true
+  },
+  {
+   "day": "2026-12-10",
+   "player": "Bilal Coulibaly",
+   "team": "WSH",
+   "opp": "IND",
+   "line": 6.5,
+   "pick": "UNDER",
+   "conf": "Coin flip",
+   "pts": 5.0,
+   "won": true
+  },
+  {
+   "day": "2026-12-10",
+   "player": "Ausar Thompson",
+   "team": "DET",
+   "opp": "PHI",
+   "line": 12.5,
+   "pick": "UNDER",
+   "conf": "Lean",
+   "pts": 12.0,
+   "won": true
+  },
+  {
+   "day": "2026-12-10",
+   "player": "Anthony Davis",
+   "team": "WSH",
+   "opp": "IND",
+   "line": 24.5,
+   "pick": "UNDER",
+   "conf": "Lean",
+   "pts": 15.0,
+   "won": true
+  },
+  {
+   "day": "2026-12-10",
+   "player": "Anthony Black",
+   "team": "ORL",
+   "opp": "CHI",
+   "line": 12.5,
+   "pick": "UNDER",
+   "conf": "Coin flip",
+   "pts": 5.0,
+   "won": true
+  },
+  {
+   "day": "2026-12-10",
+   "player": "Anfernee Simons",
+   "team": "PHI",
+   "opp": "DET",
+   "line": 7.5,
+   "pick": "UNDER",
+   "conf": "Coin flip",
+   "pts": 6.0,
+   "won": true
+  },
+  {
+   "day": "2026-12-10",
+   "player": "Andrew Nembhard",
+   "team": "IND",
+   "opp": "WSH",
+   "line": 13.5,
+   "pick": "UNDER",
+   "conf": "Coin flip",
+   "pts": 4.0,
+   "won": true
+  },
+  {
+   "day": "2026-12-10",
+   "player": "Alex Sarr",
+   "team": "WSH",
+   "opp": "IND",
+   "line": 7.5,
+   "pick": "UNDER",
+   "conf": "Lean",
+   "pts": 6.0,
+   "won": true
+  },
+  {
+   "day": "2026-12-10",
+   "player": "Aaron Nesmith",
+   "team": "IND",
+   "opp": "WSH",
+   "line": 12.5,
+   "pick": "UNDER",
+   "conf": "Coin flip",
+   "pts": 10.0,
+   "won": true
+  },
+  {
+   "day": "2026-12-10",
+   "player": "AJ Dybantsa",
+   "team": "WSH",
+   "opp": "IND",
+   "line": 18.5,
+   "pick": "OVER",
+   "conf": "Lean",
+   "pts": 16.0,
+   "won": false
+  },
   {
    "day": "2026-12-08",
    "player": "Zach Edey",
@@ -43780,14 +44649,14 @@
  },
  "learning": {
   "active": false,
-  "trained_on": 3958,
-  "holdout": 792,
-  "base_log_loss": 0.69744,
-  "learned_log_loss": 0.69355,
+  "trained_on": 4038,
+  "holdout": 808,
+  "base_log_loss": 0.69736,
+  "learned_log_loss": 0.69297,
   "coin_log_loss": 0.69315,
-  "live_log_loss": 0.69744,
+  "live_log_loss": 0.69736,
   "gate": "failed",
-  "reason": "New weights didn't clearly beat a coin flip and the live model on the newest 792 picks (gain vs coin -0.0004 against margin 0.0054; vs live +0.0039 against 0.0041), so learning is off and picks come from the base model.",
+  "reason": "New weights didn't clearly beat a coin flip and the live model on the newest 808 picks (gain vs coin +0.0002 against margin 0.0053; vs live +0.0044 against 0.0041), so learning is off and picks come from the base model.",
   "weights": {
    "edge": 0.0,
    "stats_edge": 0.0,
@@ -43795,6 +44664,6 @@
    "listed": 0.0
   },
   "bias": 0.0,
-  "updated": "2026-12-10T00:50:28+00:00"
+  "updated": "2026-12-11T03:20:16+00:00"
  }
 }
