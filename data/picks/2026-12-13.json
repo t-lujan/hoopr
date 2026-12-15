@@ -3138,7 +3138,14 @@
   "recorded_at": "2026-12-13T09:16:51+00:00",
   "source": "live",
   "version": 2,
-  "result": null
+  "result": {
+   "status": "graded",
+   "pts": 22.0,
+   "min": 41.0,
+   "outcome": "over",
+   "won": false,
+   "base_won": false
+  }
  },
  {
   "id": "401910102|3448",
@@ -3192,7 +3199,14 @@
   "recorded_at": "2026-12-13T09:16:51+00:00",
   "source": "live",
   "version": 2,
-  "result": null
+  "result": {
+   "status": "graded",
+   "pts": 0.0,
+   "min": 27.0,
+   "outcome": "under",
+   "won": false,
+   "base_won": false
+  }
  },
  {
   "id": "401910102|4396907",
@@ -3246,7 +3260,14 @@
   "recorded_at": "2026-12-13T09:16:51+00:00",
   "source": "live",
   "version": 2,
-  "result": null
+  "result": {
+   "status": "graded",
+   "pts": 28.0,
+   "min": 38.0,
+   "outcome": "over",
+   "won": false,
+   "base_won": false
+  }
  },
  {
   "id": "401910102|3936099",
@@ -3300,7 +3321,14 @@
   "recorded_at": "2026-12-13T09:16:51+00:00",
   "source": "live",
   "version": 2,
-  "result": null
+  "result": {
+   "status": "graded",
+   "pts": 16.0,
+   "min": 32.0,
+   "outcome": "over",
+   "won": true,
+   "base_won": true
+  }
  },
  {
   "id": "401910102|4395630",
@@ -3354,7 +3382,14 @@
   "recorded_at": "2026-12-13T09:16:51+00:00",
   "source": "live",
   "version": 2,
-  "result": null
+  "result": {
+   "status": "graded",
+   "pts": 12.0,
+   "min": 38.0,
+   "outcome": "under",
+   "won": true,
+   "base_won": true
+  }
  },
  {
   "id": "401910102|4432170",
@@ -3408,7 +3443,14 @@
   "recorded_at": "2026-12-13T09:16:51+00:00",
   "source": "live",
   "version": 2,
-  "result": null
+  "result": {
+   "status": "graded",
+   "pts": 6.0,
+   "min": 25.0,
+   "outcome": "under",
+   "won": true,
+   "base_won": true
+  }
  },
  {
   "id": "401910102|4592479",
@@ -3462,7 +3504,14 @@
   "recorded_at": "2026-12-13T09:16:51+00:00",
   "source": "live",
   "version": 2,
-  "result": null
+  "result": {
+   "status": "graded",
+   "pts": 2.0,
+   "min": 30.0,
+   "outcome": "under",
+   "won": true,
+   "base_won": true
+  }
  },
  {
   "id": "401910102|5254165",
@@ -3516,7 +3565,14 @@
   "recorded_at": "2026-12-13T09:16:51+00:00",
   "source": "live",
   "version": 2,
-  "result": null
+  "result": {
+   "status": "graded",
+   "pts": 7.0,
+   "min": 17.0,
+   "outcome": "under",
+   "won": false,
+   "base_won": false
+  }
  },
  {
   "id": "401910102|3064560",
@@ -3570,7 +3626,14 @@
   "recorded_at": "2026-12-13T09:16:51+00:00",
   "source": "live",
   "version": 2,
-  "result": null
+  "result": {
+   "status": "graded",
+   "pts": 0.0,
+   "min": 11.0,
+   "outcome": "under",
+   "won": true,
+   "base_won": true
+  }
  },
  {
   "id": "401910102|4065778",
@@ -3624,7 +3687,14 @@
   "recorded_at": "2026-12-13T09:16:51+00:00",
   "source": "live",
   "version": 2,
-  "result": null
+  "result": {
+   "status": "graded",
+   "pts": 3.0,
+   "min": 24.0,
+   "outcome": "under",
+   "won": true,
+   "base_won": true
+  }
  },
  {
   "id": "401910102|4066648",
@@ -3678,7 +3748,14 @@
   "recorded_at": "2026-12-13T09:16:51+00:00",
   "source": "live",
   "version": 2,
-  "result": null
+  "result": {
+   "status": "graded",
+   "pts": 14.0,
+   "min": 33.0,
+   "outcome": "over",
+   "won": true,
+   "base_won": true
+  }
  },
  {
   "id": "401910102|4845367",
@@ -3732,7 +3809,14 @@
   "recorded_at": "2026-12-13T09:16:51+00:00",
   "source": "live",
   "version": 2,
-  "result": null
+  "result": {
+   "status": "graded",
+   "pts": 17.0,
+   "min": 40.0,
+   "outcome": "under",
+   "won": true,
+   "base_won": true
+  }
  },
  {
   "id": "401910102|6440",
@@ -3786,7 +3870,14 @@
   "recorded_at": "2026-12-13T09:16:51+00:00",
   "source": "live",
   "version": 2,
-  "result": null
+  "result": {
+   "status": "graded",
+   "pts": 6.0,
+   "min": 15.0,
+   "outcome": "under",
+   "won": null,
+   "base_won": false
+  }
  },
  {
   "id": "401910103|5142620",
@@ -3840,7 +3931,14 @@
   "recorded_at": "2026-12-13T09:16:51+00:00",
   "source": "live",
   "version": 2,
-  "result": null
+  "result": {
+   "status": "graded",
+   "pts": 36.0,
+   "min": 38.0,
+   "outcome": "over",
+   "won": true,
+   "base_won": true
+  }
  },
  {
   "id": "401910103|4065732",
@@ -3894,7 +3992,14 @@
   "recorded_at": "2026-12-13T09:16:51+00:00",
   "source": "live",
   "version": 2,
-  "result": null
+  "result": {
+   "status": "graded",
+   "pts": 14.0,
+   "min": 34.0,
+   "outcome": "under",
+   "won": true,
+   "base_won": true
+  }
  },
  {
   "id": "401910103|4869780",
@@ -3948,7 +4053,14 @@
   "recorded_at": "2026-12-13T09:16:51+00:00",
   "source": "live",
   "version": 2,
-  "result": null
+  "result": {
+   "status": "graded",
+   "pts": 14.0,
+   "min": 28.0,
+   "outcome": "over",
+   "won": false,
+   "base_won": false
+  }
  },
  {
   "id": "401910103|3155942",
@@ -4002,7 +4114,14 @@
   "recorded_at": "2026-12-13T09:16:51+00:00",
   "source": "live",
   "version": 2,
-  "result": null
+  "result": {
+   "status": "graded",
+   "pts": 6.0,
+   "min": 19.0,
+   "outcome": "under",
+   "won": true,
+   "base_won": true
+  }
  },
  {
   "id": "401910103|4277813",
@@ -4056,7 +4175,14 @@
   "recorded_at": "2026-12-13T09:16:51+00:00",
   "source": "live",
   "version": 2,
-  "result": null
+  "result": {
+   "status": "graded",
+   "pts": 8.0,
+   "min": 24.0,
+   "outcome": "over",
+   "won": false,
+   "base_won": false
+  }
  },
  {
   "id": "401910103|4437244",
@@ -4110,7 +4236,14 @@
   "recorded_at": "2026-12-13T09:16:51+00:00",
   "source": "live",
   "version": 2,
-  "result": null
+  "result": {
+   "status": "graded",
+   "pts": 4.0,
+   "min": 26.0,
+   "outcome": "under",
+   "won": true,
+   "base_won": true
+  }
  },
  {
   "id": "401910103|5144091",
@@ -4164,7 +4297,14 @@
   "recorded_at": "2026-12-13T09:16:51+00:00",
   "source": "live",
   "version": 2,
-  "result": null
+  "result": {
+   "status": "graded",
+   "pts": 12.0,
+   "min": 23.0,
+   "outcome": "under",
+   "won": false,
+   "base_won": false
+  }
  },
  {
   "id": "401910103|4594327",
@@ -4218,7 +4358,10 @@
   "recorded_at": "2026-12-13T09:16:51+00:00",
   "source": "live",
   "version": 2,
-  "result": null
+  "result": {
+   "status": "void",
+   "reason": "did not play"
+  }
  },
  {
   "id": "401910103|4278104",
@@ -4272,7 +4415,14 @@
   "recorded_at": "2026-12-13T09:16:51+00:00",
   "source": "live",
   "version": 2,
-  "result": null
+  "result": {
+   "status": "graded",
+   "pts": 28.0,
+   "min": 34.0,
+   "outcome": "over",
+   "won": true,
+   "base_won": true
+  }
  },
  {
   "id": "401910103|4397136",
@@ -4326,7 +4476,14 @@
   "recorded_at": "2026-12-13T09:16:51+00:00",
   "source": "live",
   "version": 2,
-  "result": null
+  "result": {
+   "status": "graded",
+   "pts": 7.0,
+   "min": 16.0,
+   "outcome": "under",
+   "won": true,
+   "base_won": true
+  }
  },
  {
   "id": "401910103|5061589",
@@ -4380,7 +4537,14 @@
   "recorded_at": "2026-12-13T09:16:51+00:00",
   "source": "live",
   "version": 2,
-  "result": null
+  "result": {
+   "status": "graded",
+   "pts": 8.0,
+   "min": 19.0,
+   "outcome": "over",
+   "won": false,
+   "base_won": false
+  }
  },
  {
   "id": "401910103|3064440",
@@ -4434,7 +4598,14 @@
   "recorded_at": "2026-12-13T09:16:51+00:00",
   "source": "live",
   "version": 2,
-  "result": null
+  "result": {
+   "status": "graded",
+   "pts": 20.0,
+   "min": 32.0,
+   "outcome": "over",
+   "won": true,
+   "base_won": true
+  }
  },
  {
   "id": "401910103|4395628",
@@ -4488,6 +4659,13 @@
   "recorded_at": "2026-12-13T09:16:51+00:00",
   "source": "live",
   "version": 2,
-  "result": null
+  "result": {
+   "status": "graded",
+   "pts": 23.0,
+   "min": 35.0,
+   "outcome": "under",
+   "won": false,
+   "base_won": false
+  }
  }
 ]
