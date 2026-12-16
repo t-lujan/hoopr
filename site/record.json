@@ -1,68 +1,68 @@
 {
- "updated": "2026-12-16T04:43:25+00:00",
+ "updated": "2026-12-16T19:53:43+00:00",
  "version": 2,
  "version_since": "2026-10-30T05:33:40+00:00",
  "break_even": 0.5238,
  "since": "2026-10-30",
  "until": "2026-12-15",
  "overall": {
-  "w": 1806,
-  "l": 1730,
+  "w": 1812,
+  "l": 1737,
   "p": 0,
-  "win_pct": 0.5107,
-  "units": -141.13
+  "win_pct": 0.5106,
+  "units": -142.9
  },
  "base_model": {
-  "w": 1806,
-  "l": 1730,
+  "w": 1812,
+  "l": 1737,
   "p": 0,
-  "win_pct": 0.5107,
-  "units": -141.13
+  "win_pct": 0.5106,
+  "units": -142.9
  },
  "by_confidence": {
   "Coin flip": {
-   "w": 695,
-   "l": 723,
+   "w": 698,
+   "l": 725,
    "p": 0,
-   "win_pct": 0.4901,
-   "units": -108.09
+   "win_pct": 0.4905,
+   "units": -107.46
   },
   "Lean": {
-   "w": 674,
-   "l": 655,
+   "w": 675,
+   "l": 658,
    "p": 0,
-   "win_pct": 0.5071,
-   "units": -62.79
+   "win_pct": 0.5064,
+   "units": -64.9
   },
   "Moderate": {
-   "w": 383,
-   "l": 291,
+   "w": 385,
+   "l": 292,
    "p": 0,
-   "win_pct": 0.5682,
-   "units": 43.11
+   "win_pct": 0.5687,
+   "units": 43.82
   },
   "Strong": {
    "w": 54,
-   "l": 61,
+   "l": 62,
    "p": 0,
-   "win_pct": 0.4696,
-   "units": -13.37
+   "win_pct": 0.4655,
+   "units": -14.37
   }
  },
  "by_side": {
   "OVER": {
    "w": 553,
-   "l": 600,
+   "l": 602,
    "p": 0,
-   "win_pct": 0.4796,
-   "units": -114.42
+   "win_pct": 0.4788,
+   "units": -116.42
   },
   "UNDER": {
-   "w": 1253,
-   "l": 1130,
+   "w": 1259,
+   "l": 1135,
    "p": 0,
-   "win_pct": 0.5258,
-   "units": -26.72
+   "win_pct": 0.5259,
+   "units": -26.48
   }
  },
  "by_day": [
@@ -172,45 +172,188 @@
   },
   {
    "day": "2026-12-15",
-   "w": 8,
-   "l": 4,
+   "w": 14,
+   "l": 11,
    "p": 0,
-   "win_pct": 0.6667,
-   "units": 2.96
+   "win_pct": 0.56,
+   "units": 1.19
   }
  ],
  "calibration": [
   {
    "lo": 0.5,
    "hi": 0.53,
-   "n": 1413,
+   "n": 1418,
    "predicted": 0.5146,
-   "actual": 0.4904
+   "actual": 0.4908
   },
   {
    "lo": 0.53,
    "hi": 0.57,
-   "n": 1332,
+   "n": 1336,
    "predicted": 0.5475,
-   "actual": 0.506
+   "actual": 0.5052
   },
   {
    "lo": 0.57,
    "hi": 0.62,
-   "n": 631,
+   "n": 634,
    "predicted": 0.5899,
-   "actual": 0.5674
+   "actual": 0.5678
   },
   {
    "lo": 0.62,
    "hi": 1.0,
-   "n": 160,
-   "predicted": 0.6473,
-   "actual": 0.5062
+   "n": 161,
+   "predicted": 0.6474,
+   "actual": 0.5031
   }
  ],
- "pending": 13,
+ "pending": 116,
  "picks": [
+  {
+   "day": "2026-12-15",
+   "player": "Toumani Camara",
+   "team": "POR",
+   "opp": "DEN",
+   "line": 13.5,
+   "pick": "OVER",
+   "conf": "Coin flip",
+   "pts": 13.0,
+   "won": false
+  },
+  {
+   "day": "2026-12-15",
+   "player": "Sidy Cissoko",
+   "team": "POR",
+   "opp": "DEN",
+   "line": 8.5,
+   "pick": "UNDER",
+   "conf": "Strong",
+   "pts": 9.0,
+   "won": false
+  },
+  {
+   "day": "2026-12-15",
+   "player": "Scoot Henderson",
+   "team": "POR",
+   "opp": "DEN",
+   "line": 14.5,
+   "pick": "UNDER",
+   "conf": "Moderate",
+   "pts": 11.0,
+   "won": true
+  },
+  {
+   "day": "2026-12-15",
+   "player": "Nikola Jokic",
+   "team": "DEN",
+   "opp": "POR",
+   "line": 24.5,
+   "pick": "UNDER",
+   "conf": "Coin flip",
+   "pts": 30.0,
+   "won": false
+  },
+  {
+   "day": "2026-12-15",
+   "player": "Julian Strawther",
+   "team": "DEN",
+   "opp": "POR",
+   "line": 8.5,
+   "pick": "UNDER",
+   "conf": "Lean",
+   "pts": 10.0,
+   "won": false
+  },
+  {
+   "day": "2026-12-15",
+   "player": "Jamal Murray",
+   "team": "DEN",
+   "opp": "POR",
+   "line": 25.5,
+   "pick": "UNDER",
+   "conf": "Lean",
+   "pts": 20.0,
+   "won": true
+  },
+  {
+   "day": "2026-12-15",
+   "player": "Ja Morant",
+   "team": "POR",
+   "opp": "DEN",
+   "line": 19.5,
+   "pick": "UNDER",
+   "conf": "Lean",
+   "pts": 21.0,
+   "won": false
+  },
+  {
+   "day": "2026-12-15",
+   "player": "Donovan Clingan",
+   "team": "POR",
+   "opp": "DEN",
+   "line": 13.5,
+   "pick": "UNDER",
+   "conf": "Moderate",
+   "pts": 13.0,
+   "won": true
+  },
+  {
+   "day": "2026-12-15",
+   "player": "Deni Avdija",
+   "team": "POR",
+   "opp": "DEN",
+   "line": 25.5,
+   "pick": "UNDER",
+   "conf": "Coin flip",
+   "pts": 25.0,
+   "won": true
+  },
+  {
+   "day": "2026-12-15",
+   "player": "DeMar DeRozan",
+   "team": "DEN",
+   "opp": "POR",
+   "line": 10.5,
+   "pick": "UNDER",
+   "conf": "Moderate",
+   "pts": 17.0,
+   "won": false
+  },
+  {
+   "day": "2026-12-15",
+   "player": "Christian Braun",
+   "team": "DEN",
+   "opp": "POR",
+   "line": 11.5,
+   "pick": "UNDER",
+   "conf": "Coin flip",
+   "pts": 9.0,
+   "won": true
+  },
+  {
+   "day": "2026-12-15",
+   "player": "Cameron Johnson",
+   "team": "DEN",
+   "opp": "POR",
+   "line": 11.5,
+   "pick": "OVER",
+   "conf": "Lean",
+   "pts": 9.0,
+   "won": false
+  },
+  {
+   "day": "2026-12-15",
+   "player": "Aaron Gordon",
+   "team": "DEN",
+   "opp": "POR",
+   "line": 9.5,
+   "pick": "UNDER",
+   "conf": "Coin flip",
+   "pts": 8.0,
+   "won": true
+  },
   {
    "day": "2026-12-15",
    "player": "Victor Wembanyama",
@@ -49038,14 +49181,14 @@
  },
  "learning": {
   "active": false,
-  "trained_on": 4445,
-  "holdout": 889,
-  "base_log_loss": 0.69584,
-  "learned_log_loss": 0.69325,
+  "trained_on": 4458,
+  "holdout": 892,
+  "base_log_loss": 0.696,
+  "learned_log_loss": 0.69346,
   "coin_log_loss": 0.69315,
-  "live_log_loss": 0.69584,
+  "live_log_loss": 0.696,
   "gate": "failed",
-  "reason": "New weights didn't clearly beat a coin flip and the live model on the newest 889 picks (gain vs coin -0.0001 against margin 0.0045; vs live +0.0026 against 0.0037), so learning is off and picks come from the base model.",
+  "reason": "New weights didn't clearly beat a coin flip and the live model on the newest 892 picks (gain vs coin -0.0003 against margin 0.0047; vs live +0.0025 against 0.0037), so learning is off and picks come from the base model.",
   "weights": {
    "edge": 0.0,
    "stats_edge": 0.0,
@@ -49053,6 +49196,6 @@
    "listed": 0.0
   },
   "bias": 0.0,
-  "updated": "2026-12-16T04:43:25+00:00"
+  "updated": "2026-12-16T19:53:43+00:00"
  }
 }
