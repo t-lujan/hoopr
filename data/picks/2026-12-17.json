@@ -1468,11 +1468,11 @@
   "home": false,
   "line": 16.5,
   "prices": {
-   "over": -108,
-   "under": -118
+   "over": -112,
+   "under": -114
   },
-  "p_market": 0.4896,
-  "break_even": 0.5413,
+  "p_market": 0.4979,
+  "break_even": 0.5327,
   "pick": "UNDER",
   "confidence": "Coin flip",
   "p_over": 0.4813,
@@ -1506,7 +1506,7 @@
    "f_blowout": 0.0
   },
   "learned": false,
-  "recorded_at": "2026-12-17T19:56:30+00:00",
+  "recorded_at": "2026-12-18T00:58:56+00:00",
   "source": "live",
   "version": 2,
   "result": null
@@ -1520,47 +1520,47 @@
   "team": "DEN",
   "opponent": "ATL",
   "home": true,
-  "line": 13.5,
+  "line": 12.5,
   "prices": {
-   "over": -102,
-   "under": -125
+   "over": -125,
+   "under": -102
   },
-  "p_market": 0.4761,
-  "break_even": 0.5556,
+  "p_market": 0.5239,
+  "break_even": 0.505,
   "pick": "UNDER",
-  "confidence": "Lean",
-  "p_over": 0.4551,
-  "p_base": 0.4551,
-  "projection": 13.3,
+  "confidence": "Coin flip",
+  "p_over": 0.4763,
+  "p_base": 0.4763,
+  "projection": 12.5,
   "stats_projection": 12.56,
   "sim": {
-   "over": 947,
-   "under": 1053,
+   "over": 959,
+   "under": 1041,
    "push": 0,
-   "median": 13,
+   "median": 12,
    "p10": 7,
-   "p90": 20
+   "p90": 19
   },
   "features": {
-   "edge": -0.03619,
-   "stats_edge": -0.18093,
-   "hit_rate": -0.40547,
+   "edge": 0.0023,
+   "stats_edge": 0.01149,
+   "hit_rate": -0.13353,
    "role_change": 0.0,
    "early_season": 0.0,
    "listed": 0.0,
-   "f_home": 0.01918,
-   "f_rest": -0.06906,
-   "f_defense": -0.02302,
-   "f_pace": 0.0211,
-   "f_vegas": 0.0422,
-   "f_position": 0.00192,
-   "f_opp_injuries": 0.03453,
-   "f_h2h": 0.08057,
+   "f_home": 0.02021,
+   "f_rest": -0.07275,
+   "f_defense": -0.02425,
+   "f_pace": 0.02223,
+   "f_vegas": 0.04446,
+   "f_position": 0.00202,
+   "f_opp_injuries": 0.03637,
+   "f_h2h": 0.08487,
    "f_teammates": 0.0,
    "f_blowout": 0.0
   },
   "learned": false,
-  "recorded_at": "2026-12-17T19:56:30+00:00",
+  "recorded_at": "2026-12-18T00:58:56+00:00",
   "source": "live",
   "version": 2,
   "result": null
@@ -1576,11 +1576,11 @@
   "home": true,
   "line": 12.5,
   "prices": {
-   "over": -103,
-   "under": -123
+   "over": -129,
+   "under": 101
   },
-  "p_market": 0.4791,
-  "break_even": 0.5516,
+  "p_market": 0.531,
+  "break_even": 0.4975,
   "pick": "UNDER",
   "confidence": "Lean",
   "p_over": 0.4696,
@@ -1614,7 +1614,61 @@
    "f_blowout": 0.0
   },
   "learned": false,
-  "recorded_at": "2026-12-17T19:56:30+00:00",
+  "recorded_at": "2026-12-18T00:58:56+00:00",
+  "source": "live",
+  "version": 2,
+  "result": null
+ },
+ {
+  "id": "401910132|4280151",
+  "event_id": "401910132",
+  "tipoff": "2026-12-18T02:00:00+00:00",
+  "player_id": "4280151",
+  "player": "Corey Kispert",
+  "team": "ATL",
+  "opponent": "DEN",
+  "home": false,
+  "line": 10.5,
+  "prices": {
+   "over": -102,
+   "under": -125
+  },
+  "p_market": 0.4761,
+  "break_even": 0.5556,
+  "pick": "UNDER",
+  "confidence": "Lean",
+  "p_over": 0.4391,
+  "p_base": 0.4391,
+  "projection": 10.4,
+  "stats_projection": 10.1,
+  "sim": {
+   "over": 882,
+   "under": 1118,
+   "push": 0,
+   "median": 9,
+   "p10": 4,
+   "p90": 18
+  },
+  "features": {
+   "edge": -0.01513,
+   "stats_edge": -0.07563,
+   "hit_rate": -0.26826,
+   "role_change": 0.0,
+   "early_season": 0.0,
+   "listed": 0.0,
+   "f_home": -0.07597,
+   "f_rest": 0.01709,
+   "f_defense": 0.0133,
+   "f_pace": 0.0,
+   "f_vegas": 0.0076,
+   "f_position": 0.03989,
+   "f_opp_injuries": 0.0,
+   "f_h2h": 0.0,
+   "f_teammates": 0.16524,
+   "f_blowout": 0.0
+  },
+  "learned": false,
+  "recorded_at": "2026-12-18T00:58:56+00:00",
   "source": "live",
   "version": 2,
   "result": null
@@ -1630,11 +1684,11 @@
   "home": true,
   "line": 11.5,
   "prices": {
-   "over": -116,
-   "under": -110
+   "over": -131,
+   "under": 102
   },
-  "p_market": 0.5062,
-  "break_even": 0.5238,
+  "p_market": 0.5339,
+  "break_even": 0.495,
   "pick": "UNDER",
   "confidence": "Moderate",
   "p_over": 0.4093,
@@ -1668,7 +1722,7 @@
    "f_blowout": 0.0
   },
   "learned": false,
-  "recorded_at": "2026-12-17T19:56:30+00:00",
+  "recorded_at": "2026-12-18T00:58:56+00:00",
   "source": "live",
   "version": 2,
   "result": null
@@ -1684,11 +1738,11 @@
   "home": false,
   "line": 11.5,
   "prices": {
-   "over": 100,
-   "under": -128
+   "over": -105,
+   "under": -122
   },
-  "p_market": 0.4711,
-  "break_even": 0.5614,
+  "p_market": 0.4824,
+  "break_even": 0.5495,
   "pick": "UNDER",
   "confidence": "Moderate",
   "p_over": 0.4073,
@@ -1722,7 +1776,7 @@
    "f_blowout": 0.0
   },
   "learned": false,
-  "recorded_at": "2026-12-17T19:56:30+00:00",
+  "recorded_at": "2026-12-18T00:58:56+00:00",
   "source": "live",
   "version": 2,
   "result": null
@@ -1738,11 +1792,11 @@
   "home": true,
   "line": 23.5,
   "prices": {
-   "over": -103,
-   "under": -123
+   "over": -113,
+   "under": -113
   },
-  "p_market": 0.4791,
-  "break_even": 0.5516,
+  "p_market": 0.5,
+  "break_even": 0.5305,
   "pick": "UNDER",
   "confidence": "Lean",
   "p_over": 0.4459,
@@ -1776,7 +1830,7 @@
    "f_blowout": 0.0
   },
   "learned": false,
-  "recorded_at": "2026-12-17T19:56:30+00:00",
+  "recorded_at": "2026-12-18T00:58:56+00:00",
   "source": "live",
   "version": 2,
   "result": null
@@ -1792,11 +1846,11 @@
   "home": false,
   "line": 12.5,
   "prices": {
-   "over": -104,
-   "under": -123
+   "over": -109,
+   "under": -117
   },
-  "p_market": 0.4803,
-  "break_even": 0.5516,
+  "p_market": 0.4917,
+  "break_even": 0.5392,
   "pick": "UNDER",
   "confidence": "Moderate",
   "p_over": 0.399,
@@ -1830,7 +1884,7 @@
    "f_blowout": 0.0
   },
   "learned": false,
-  "recorded_at": "2026-12-17T19:56:30+00:00",
+  "recorded_at": "2026-12-18T00:58:56+00:00",
   "source": "live",
   "version": 2,
   "result": null
@@ -1846,11 +1900,11 @@
   "home": false,
   "line": 11.5,
   "prices": {
-   "over": -102,
-   "under": -124
+   "over": 101,
+   "under": -129
   },
-  "p_market": 0.477,
-  "break_even": 0.5536,
+  "p_market": 0.469,
+  "break_even": 0.5633,
   "pick": "UNDER",
   "confidence": "Moderate",
   "p_over": 0.391,
@@ -1884,7 +1938,7 @@
    "f_blowout": 0.0
   },
   "learned": false,
-  "recorded_at": "2026-12-17T19:56:30+00:00",
+  "recorded_at": "2026-12-18T00:58:56+00:00",
   "source": "live",
   "version": 2,
   "result": null
@@ -1898,47 +1952,47 @@
   "team": "ATL",
   "opponent": "DEN",
   "home": false,
-  "line": 21.5,
+  "line": 22.5,
   "prices": {
-   "over": -121,
-   "under": -106
+   "over": -103,
+   "under": -124
   },
-  "p_market": 0.5155,
-  "break_even": 0.5146,
+  "p_market": 0.4782,
+  "break_even": 0.5536,
   "pick": "UNDER",
   "confidence": "Lean",
-  "p_over": 0.4629,
-  "p_base": 0.4629,
-  "projection": 21.7,
+  "p_over": 0.4453,
+  "p_base": 0.4453,
+  "projection": 22.5,
   "stats_projection": 22.59,
   "sim": {
-   "over": 990,
-   "under": 1010,
+   "over": 943,
+   "under": 1057,
    "push": 0,
-   "median": 21,
+   "median": 22,
    "p10": 13,
-   "p90": 31
+   "p90": 33
   },
   "features": {
-   "edge": 0.03036,
-   "stats_edge": 0.15179,
+   "edge": 0.0023,
+   "stats_edge": 0.01149,
    "hit_rate": -0.54654,
    "role_change": 0.0,
    "early_season": 0.0,
    "listed": 0.0,
    "f_home": 0.0,
-   "f_rest": 0.02795,
-   "f_defense": 0.02236,
-   "f_pace": 0.0014,
-   "f_vegas": 0.01258,
-   "f_position": -0.09083,
+   "f_rest": 0.02666,
+   "f_defense": 0.02133,
+   "f_pace": 0.00133,
+   "f_vegas": 0.012,
+   "f_position": -0.08664,
    "f_opp_injuries": 0.0,
-   "f_h2h": 0.13974,
-   "f_teammates": 0.30882,
+   "f_h2h": 0.1333,
+   "f_teammates": 0.29459,
    "f_blowout": 0.0
   },
   "learned": false,
-  "recorded_at": "2026-12-17T19:56:30+00:00",
+  "recorded_at": "2026-12-18T00:58:56+00:00",
   "source": "live",
   "version": 2,
   "result": null
@@ -1954,11 +2008,11 @@
   "home": true,
   "line": 25.5,
   "prices": {
-   "over": -108,
-   "under": -118
+   "over": -117,
+   "under": -109
   },
-  "p_market": 0.4896,
-  "break_even": 0.5413,
+  "p_market": 0.5083,
+  "break_even": 0.5215,
   "pick": "UNDER",
   "confidence": "Coin flip",
   "p_over": 0.4828,
@@ -1992,7 +2046,7 @@
    "f_blowout": 0.0
   },
   "learned": false,
-  "recorded_at": "2026-12-17T19:56:30+00:00",
+  "recorded_at": "2026-12-18T00:58:56+00:00",
   "source": "live",
   "version": 2,
   "result": null
@@ -2008,11 +2062,11 @@
   "home": false,
   "line": 14.5,
   "prices": {
-   "over": -116,
-   "under": -110
+   "over": -122,
+   "under": -105
   },
-  "p_market": 0.5062,
-  "break_even": 0.5238,
+  "p_market": 0.5176,
+  "break_even": 0.5122,
   "pick": "UNDER",
   "confidence": "Coin flip",
   "p_over": 0.4987,
@@ -2046,7 +2100,7 @@
    "f_blowout": 0.0
   },
   "learned": false,
-  "recorded_at": "2026-12-17T19:56:30+00:00",
+  "recorded_at": "2026-12-18T00:58:56+00:00",
   "source": "live",
   "version": 2,
   "result": null
@@ -2062,11 +2116,11 @@
   "home": true,
   "line": 7.5,
   "prices": {
-   "over": -117,
-   "under": -109
+   "over": -118,
+   "under": -108
   },
-  "p_market": 0.5083,
-  "break_even": 0.5215,
+  "p_market": 0.5104,
+  "break_even": 0.5192,
   "pick": "UNDER",
   "confidence": "Strong",
   "p_over": 0.3495,
@@ -2100,7 +2154,61 @@
    "f_blowout": 0.0
   },
   "learned": false,
-  "recorded_at": "2026-12-17T19:56:30+00:00",
+  "recorded_at": "2026-12-18T00:58:56+00:00",
+  "source": "live",
+  "version": 2,
+  "result": null
+ },
+ {
+  "id": "401910132|5106262",
+  "event_id": "401910132",
+  "tipoff": "2026-12-18T02:00:00+00:00",
+  "player_id": "5106262",
+  "player": "Zuby Ejiofor",
+  "team": "ATL",
+  "opponent": "DEN",
+  "home": false,
+  "line": 6.5,
+  "prices": {
+   "over": -130,
+   "under": 102
+  },
+  "p_market": 0.5331,
+  "break_even": 0.495,
+  "pick": "UNDER",
+  "confidence": "Lean",
+  "p_over": 0.4327,
+  "p_base": 0.4327,
+  "projection": 6.5,
+  "stats_projection": 6.59,
+  "sim": {
+   "over": 878,
+   "under": 1122,
+   "push": 0,
+   "median": 6,
+   "p10": 2,
+   "p90": 13
+  },
+  "features": {
+   "edge": 0.00473,
+   "stats_edge": 0.02366,
+   "hit_rate": -0.34831,
+   "role_change": 0.0,
+   "early_season": 0.0,
+   "listed": 0.0,
+   "f_home": 0.04343,
+   "f_rest": 0.01533,
+   "f_defense": 0.01277,
+   "f_pace": 0.0,
+   "f_vegas": 0.00766,
+   "f_position": 0.03577,
+   "f_opp_injuries": 0.0,
+   "f_h2h": 0.0,
+   "f_teammates": 0.13795,
+   "f_blowout": 0.0
+  },
+  "learned": false,
+  "recorded_at": "2026-12-18T00:58:56+00:00",
   "source": "live",
   "version": 2,
   "result": null
