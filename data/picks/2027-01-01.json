@@ -3358,11 +3358,11 @@
   "home": true,
   "line": 12.5,
   "prices": {
-   "over": -103,
-   "under": -124
+   "over": -105,
+   "under": -122
   },
-  "p_market": 0.4782,
-  "break_even": 0.5536,
+  "p_market": 0.4824,
+  "break_even": 0.5495,
   "pick": "UNDER",
   "confidence": "Moderate",
   "p_over": 0.4064,
@@ -3379,7 +3379,7 @@
   },
   "features": {
    "edge": -0.01845,
-   "stats_edge": -0.09227,
+   "stats_edge": -0.09225,
    "hit_rate": -0.40547,
    "role_change": 0.0,
    "early_season": 0.0,
@@ -3396,7 +3396,7 @@
    "f_blowout": 0.0
   },
   "learned": false,
-  "recorded_at": "2027-01-01T21:48:17+00:00",
+  "recorded_at": "2027-01-02T02:12:01+00:00",
   "source": "live",
   "version": 2,
   "result": null
@@ -3412,11 +3412,11 @@
   "home": false,
   "line": 16.5,
   "prices": {
-   "over": -113,
-   "under": -113
+   "over": -114,
+   "under": -111
   },
-  "p_market": 0.5,
-  "break_even": 0.5305,
+  "p_market": 0.5031,
+  "break_even": 0.5261,
   "pick": "UNDER",
   "confidence": "Lean",
   "p_over": 0.4463,
@@ -3432,8 +3432,8 @@
    "p90": 25
   },
   "features": {
-   "edge": 0.02139,
-   "stats_edge": 0.10696,
+   "edge": 0.0214,
+   "stats_edge": 0.10698,
    "hit_rate": -0.69315,
    "role_change": 0.0,
    "early_season": 0.0,
@@ -3450,7 +3450,7 @@
    "f_blowout": -0.01362
   },
   "learned": false,
-  "recorded_at": "2027-01-01T21:48:17+00:00",
+  "recorded_at": "2027-01-02T02:12:01+00:00",
   "source": "live",
   "version": 2,
   "result": null
@@ -3466,11 +3466,11 @@
   "home": true,
   "line": 11.5,
   "prices": {
-   "over": -118,
-   "under": -108
+   "over": -121,
+   "under": -106
   },
-  "p_market": 0.5104,
-  "break_even": 0.5413,
+  "p_market": 0.5155,
+  "break_even": 0.5475,
   "pick": "OVER",
   "confidence": "Lean",
   "p_over": 0.5608,
@@ -3487,7 +3487,7 @@
   },
   "features": {
    "edge": 0.11064,
-   "stats_edge": 0.5532,
+   "stats_edge": 0.55322,
    "hit_rate": 0.69315,
    "role_change": 0.0,
    "early_season": 0.0,
@@ -3504,7 +3504,7 @@
    "f_blowout": 0.0
   },
   "learned": false,
-  "recorded_at": "2027-01-01T21:48:17+00:00",
+  "recorded_at": "2027-01-02T02:12:01+00:00",
   "source": "live",
   "version": 2,
   "result": null
@@ -3574,11 +3574,11 @@
   "home": true,
   "line": 18.5,
   "prices": {
-   "over": -115,
-   "under": -110
+   "over": -121,
+   "under": -105
   },
-  "p_market": 0.5052,
-  "break_even": 0.5349,
+  "p_market": 0.5167,
+  "break_even": 0.5475,
   "pick": "OVER",
   "confidence": "Coin flip",
   "p_over": 0.5057,
@@ -3594,8 +3594,8 @@
    "p90": 29
   },
   "features": {
-   "edge": 0.10296,
-   "stats_edge": 0.51481,
+   "edge": 0.10297,
+   "stats_edge": 0.51484,
    "hit_rate": 0.13353,
    "role_change": 0.0,
    "early_season": 0.0,
@@ -3612,7 +3612,7 @@
    "f_blowout": -0.0161
   },
   "learned": false,
-  "recorded_at": "2027-01-01T21:48:17+00:00",
+  "recorded_at": "2027-01-02T02:12:01+00:00",
   "source": "live",
   "version": 2,
   "result": null
@@ -3628,11 +3628,11 @@
   "home": true,
   "line": 19.5,
   "prices": {
-   "over": -114,
-   "under": -112
+   "over": -121,
+   "under": -105
   },
-  "p_market": 0.5021,
-  "break_even": 0.5327,
+  "p_market": 0.5167,
+  "break_even": 0.5475,
   "pick": "OVER",
   "confidence": "Lean",
   "p_over": 0.533,
@@ -3649,7 +3649,7 @@
   },
   "features": {
    "edge": 0.07542,
-   "stats_edge": 0.37708,
+   "stats_edge": 0.3771,
    "hit_rate": 0.0,
    "role_change": 0.0,
    "early_season": 0.0,
@@ -3666,7 +3666,115 @@
    "f_blowout": -0.01721
   },
   "learned": false,
-  "recorded_at": "2027-01-01T21:48:17+00:00",
+  "recorded_at": "2027-01-02T02:12:01+00:00",
+  "source": "live",
+  "version": 2,
+  "result": null
+ },
+ {
+  "id": "401910240|4277951",
+  "event_id": "401910240",
+  "tipoff": "2027-01-02T02:30:00+00:00",
+  "player_id": "4277951",
+  "player": "Luka Garza",
+  "team": "BOS",
+  "opponent": "UTAH",
+  "home": false,
+  "line": 7.5,
+  "prices": {
+   "over": -121,
+   "under": -105
+  },
+  "p_market": 0.5167,
+  "break_even": 0.5122,
+  "pick": "UNDER",
+  "confidence": "Strong",
+  "p_over": 0.3431,
+  "p_base": 0.3431,
+  "projection": 7.4,
+  "stats_projection": 6.95,
+  "sim": {
+   "over": 715,
+   "under": 1285,
+   "push": 0,
+   "median": 6,
+   "p10": 2,
+   "p90": 15
+  },
+  "features": {
+   "edge": -0.01957,
+   "stats_edge": -0.09785,
+   "hit_rate": -0.8473,
+   "role_change": 0.0,
+   "early_season": 0.0,
+   "listed": 0.0,
+   "f_home": -0.01246,
+   "f_rest": 0.0,
+   "f_defense": 0.00712,
+   "f_pace": 0.00534,
+   "f_vegas": 0.0089,
+   "f_position": -0.06408,
+   "f_opp_injuries": 0.01424,
+   "f_h2h": 0.06052,
+   "f_teammates": 0.16197,
+   "f_blowout": 0.0
+  },
+  "learned": false,
+  "recorded_at": "2027-01-02T02:12:01+00:00",
+  "source": "live",
+  "version": 2,
+  "result": null
+ },
+ {
+  "id": "401910240|4277919",
+  "event_id": "401910240",
+  "tipoff": "2027-01-02T02:30:00+00:00",
+  "player_id": "4277919",
+  "player": "Mo Bamba",
+  "team": "UTAH",
+  "opponent": "BOS",
+  "home": true,
+  "line": 6.5,
+  "prices": {
+   "over": -121,
+   "under": -106
+  },
+  "p_market": 0.5155,
+  "break_even": 0.5146,
+  "pick": "UNDER",
+  "confidence": "Strong",
+  "p_over": 0.27,
+  "p_base": 0.27,
+  "projection": 6.2,
+  "stats_projection": 4.93,
+  "sim": {
+   "over": 431,
+   "under": 1569,
+   "push": 0,
+   "median": 5,
+   "p10": 2,
+   "p90": 13
+  },
+  "features": {
+   "edge": -0.06102,
+   "stats_edge": -0.3051,
+   "hit_rate": -0.26826,
+   "role_change": 0.0,
+   "early_season": 0.0,
+   "listed": 0.0,
+   "f_home": -0.00778,
+   "f_rest": 0.0,
+   "f_defense": -0.01751,
+   "f_pace": -0.00195,
+   "f_vegas": -0.01557,
+   "f_position": -0.01751,
+   "f_opp_injuries": 0.01168,
+   "f_h2h": 0.0,
+   "f_teammates": 0.12454,
+   "f_blowout": 0.0
+  },
+  "learned": false,
+  "recorded_at": "2027-01-02T02:12:01+00:00",
   "source": "live",
   "version": 2,
   "result": null
@@ -3680,47 +3788,47 @@
   "team": "BOS",
   "opponent": "UTAH",
   "home": false,
-  "line": 12.5,
+  "line": 13.5,
   "prices": {
-   "over": -110,
-   "under": -116
+   "over": -101,
+   "under": -127
   },
-  "p_market": 0.4938,
-  "break_even": 0.537,
+  "p_market": 0.4732,
+  "break_even": 0.5595,
   "pick": "UNDER",
   "confidence": "Lean",
-  "p_over": 0.4676,
-  "p_base": 0.4676,
-  "projection": 12.5,
+  "p_over": 0.4605,
+  "p_base": 0.4605,
+  "projection": 13.3,
   "stats_projection": 12.43,
   "sim": {
-   "over": 958,
-   "under": 1042,
+   "over": 939,
+   "under": 1061,
    "push": 0,
-   "median": 12,
-   "p10": 5,
-   "p90": 19
+   "median": 13,
+   "p10": 6,
+   "p90": 20
   },
   "features": {
-   "edge": -0.00253,
-   "stats_edge": -0.01264,
+   "edge": -0.03858,
+   "stats_edge": -0.19289,
    "hit_rate": -0.26826,
    "role_change": 0.0,
    "early_season": 0.0,
    "listed": 0.0,
-   "f_home": -0.00774,
+   "f_home": -0.00724,
    "f_rest": 0.0,
-   "f_defense": 0.01548,
-   "f_pace": 0.01355,
-   "f_vegas": 0.01935,
-   "f_position": -0.13934,
-   "f_opp_injuries": 0.0329,
-   "f_h2h": -0.13353,
-   "f_teammates": 0.31351,
+   "f_defense": 0.01449,
+   "f_pace": 0.01268,
+   "f_vegas": 0.01811,
+   "f_position": -0.13038,
+   "f_opp_injuries": 0.03078,
+   "f_h2h": -0.12495,
+   "f_teammates": 0.29336,
    "f_blowout": 0.0
   },
   "learned": false,
-  "recorded_at": "2027-01-01T21:48:17+00:00",
+  "recorded_at": "2027-01-02T02:12:01+00:00",
   "source": "live",
   "version": 2,
   "result": null
@@ -3736,11 +3844,11 @@
   "home": false,
   "line": 22.5,
   "prices": {
-   "over": -107,
-   "under": -119
+   "over": -108,
+   "under": -118
   },
-  "p_market": 0.4875,
-  "break_even": 0.5169,
+  "p_market": 0.4896,
+  "break_even": 0.5192,
   "pick": "OVER",
   "confidence": "Coin flip",
   "p_over": 0.5012,
@@ -3757,7 +3865,7 @@
   },
   "features": {
    "edge": 0.03137,
-   "stats_edge": 0.15683,
+   "stats_edge": 0.15685,
    "hit_rate": -0.54654,
    "role_change": 0.0,
    "early_season": 0.0,
@@ -3774,7 +3882,7 @@
    "f_blowout": -0.01106
   },
   "learned": false,
-  "recorded_at": "2027-01-01T21:48:17+00:00",
+  "recorded_at": "2027-01-02T02:12:01+00:00",
   "source": "live",
   "version": 2,
   "result": null
@@ -3788,47 +3896,47 @@
   "team": "BOS",
   "opponent": "UTAH",
   "home": false,
-  "line": 18.5,
+  "line": 19.5,
   "prices": {
-   "over": -120,
-   "under": -106
+   "over": -102,
+   "under": -125
   },
-  "p_market": 0.5146,
-  "break_even": 0.5146,
+  "p_market": 0.4761,
+  "break_even": 0.5556,
   "pick": "UNDER",
-  "confidence": "Lean",
-  "p_over": 0.44,
-  "p_base": 0.44,
-  "projection": 19.0,
+  "confidence": "Moderate",
+  "p_over": 0.4298,
+  "p_base": 0.4298,
+  "projection": 19.8,
   "stats_projection": 20.98,
   "sim": {
-   "over": 929,
-   "under": 1071,
+   "over": 924,
+   "under": 1076,
    "push": 0,
    "median": 18,
-   "p10": 8,
-   "p90": 31
+   "p10": 9,
+   "p90": 32
   },
   "features": {
-   "edge": 0.05586,
-   "stats_edge": 0.27929,
-   "hit_rate": -0.54654,
+   "edge": 0.03348,
+   "stats_edge": 0.16742,
+   "hit_rate": -0.69315,
    "role_change": 0.0,
    "early_season": 0.0,
    "listed": 0.0,
-   "f_home": 0.04397,
+   "f_home": 0.04419,
    "f_rest": 0.0,
-   "f_defense": 0.01353,
-   "f_pace": 0.01127,
-   "f_vegas": 0.01578,
-   "f_position": 0.04622,
-   "f_opp_injuries": 0.03044,
-   "f_h2h": 0.03495,
-   "f_teammates": 0.27734,
-   "f_blowout": -0.0124
+   "f_defense": 0.0136,
+   "f_pace": 0.01133,
+   "f_vegas": 0.01586,
+   "f_position": 0.04646,
+   "f_opp_injuries": 0.0306,
+   "f_h2h": 0.03513,
+   "f_teammates": 0.27876,
+   "f_blowout": -0.01246
   },
   "learned": false,
-  "recorded_at": "2027-01-01T21:48:17+00:00",
+  "recorded_at": "2027-01-02T02:12:01+00:00",
   "source": "live",
   "version": 2,
   "result": null
@@ -3898,11 +4006,11 @@
   "home": true,
   "line": 8.5,
   "prices": {
-   "over": -113,
-   "under": -113
+   "over": -116,
+   "under": -110
   },
-  "p_market": 0.5,
-  "break_even": 0.5305,
+  "p_market": 0.5062,
+  "break_even": 0.5238,
   "pick": "UNDER",
   "confidence": "Strong",
   "p_over": 0.3321,
@@ -3918,8 +4026,8 @@
    "p90": 19
   },
   "features": {
-   "edge": 0.02966,
-   "stats_edge": 0.14832,
+   "edge": 0.02967,
+   "stats_edge": 0.14833,
    "hit_rate": -0.40547,
    "role_change": 0.0,
    "early_season": 0.0,
@@ -3936,7 +4044,7 @@
    "f_blowout": 0.0
   },
   "learned": false,
-  "recorded_at": "2027-01-01T21:48:17+00:00",
+  "recorded_at": "2027-01-02T02:12:01+00:00",
   "source": "live",
   "version": 2,
   "result": null
