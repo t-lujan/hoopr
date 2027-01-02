@@ -1,79 +1,71 @@
 {
- "updated": "2027-01-01T18:07:05+00:00",
+ "updated": "2027-01-02T16:52:43+00:00",
  "version": 2,
  "version_since": "2026-10-30T05:33:40+00:00",
  "break_even": 0.5238,
  "since": "2026-10-30",
- "until": "2026-12-31",
+ "until": "2027-01-01",
  "overall": {
-  "w": 2552,
-  "l": 2467,
+  "w": 2591,
+  "l": 2499,
   "p": 0,
-  "win_pct": 0.5085,
-  "units": -222.33
+  "win_pct": 0.509,
+  "units": -220.79
  },
  "base_model": {
-  "w": 2551,
-  "l": 2468,
+  "w": 2590,
+  "l": 2500,
   "p": 0,
-  "win_pct": 0.5083,
-  "units": -224.24
+  "win_pct": 0.5088,
+  "units": -222.7
  },
  "by_confidence": {
   "Coin flip": {
-   "w": 1009,
-   "l": 1022,
+   "w": 1022,
+   "l": 1027,
    "p": 0,
-   "win_pct": 0.4968,
-   "units": -131.46
+   "win_pct": 0.4988,
+   "units": -125.12
   },
   "Lean": {
-   "w": 928,
-   "l": 912,
+   "w": 941,
+   "l": 922,
    "p": 0,
-   "win_pct": 0.5043,
-   "units": -96.79
+   "win_pct": 0.5051,
+   "units": -95.31
   },
   "Moderate": {
-   "w": 529,
-   "l": 436,
+   "w": 541,
+   "l": 449,
    "p": 0,
-   "win_pct": 0.5482,
-   "units": 27.05
+   "win_pct": 0.5465,
+   "units": 23.94
   },
   "Strong": {
-   "w": 86,
-   "l": 97,
+   "w": 87,
+   "l": 101,
    "p": 0,
-   "win_pct": 0.4699,
-   "units": -21.12
+   "win_pct": 0.4628,
+   "units": -24.3
   }
  },
  "by_side": {
   "OVER": {
-   "w": 766,
-   "l": 819,
+   "w": 779,
+   "l": 823,
    "p": 0,
-   "win_pct": 0.4833,
-   "units": -147.1
+   "win_pct": 0.4863,
+   "units": -139.64
   },
   "UNDER": {
-   "w": 1786,
-   "l": 1648,
+   "w": 1812,
+   "l": 1676,
    "p": 0,
-   "win_pct": 0.5201,
-   "units": -75.23
+   "win_pct": 0.5195,
+   "units": -81.16
   }
  },
  "by_day": [
-  {
-   "day": "2026-12-17",
-   "w": 18,
-   "l": 22,
-   "p": 0,
-   "win_pct": 0.45,
-   "units": -5.95
-  },
   {
    "day": "2026-12-18",
    "w": 86,
@@ -177,40 +169,829 @@
    "p": 0,
    "win_pct": 0.6341,
    "units": 7.71
+  },
+  {
+   "day": "2027-01-01",
+   "w": 39,
+   "l": 32,
+   "p": 0,
+   "win_pct": 0.5493,
+   "units": 1.54
   }
  ],
  "calibration": [
   {
    "lo": 0.5,
    "hi": 0.53,
-   "n": 2021,
+   "n": 2039,
    "predicted": 0.5145,
-   "actual": 0.4968
+   "actual": 0.4988
   },
   {
    "lo": 0.53,
    "hi": 0.57,
-   "n": 1847,
+   "n": 1870,
    "predicted": 0.5475,
-   "actual": 0.5035
+   "actual": 0.5043
   },
   {
    "lo": 0.57,
    "hi": 0.62,
-   "n": 892,
-   "predicted": 0.5901,
-   "actual": 0.5482
+   "n": 911,
+   "predicted": 0.5902,
+   "actual": 0.5467
   },
   {
    "lo": 0.62,
    "hi": 1.0,
-   "n": 259,
-   "predicted": 0.6466,
-   "actual": 0.4981
+   "n": 270,
+   "predicted": 0.647,
+   "actual": 0.4926
   }
  ],
  "pending": 0,
  "picks": [
+  {
+   "day": "2027-01-01",
+   "player": "Svi Mykhailiuk",
+   "team": "UTAH",
+   "opp": "BOS",
+   "line": 8.5,
+   "pick": "UNDER",
+   "conf": "Strong",
+   "pts": 14.0,
+   "won": false
+  },
+  {
+   "day": "2027-01-01",
+   "player": "Sam Hauser",
+   "team": "BOS",
+   "opp": "UTAH",
+   "line": 9.5,
+   "pick": "UNDER",
+   "conf": "Moderate",
+   "pts": 0.0,
+   "won": true
+  },
+  {
+   "day": "2027-01-01",
+   "player": "Payton Pritchard",
+   "team": "BOS",
+   "opp": "UTAH",
+   "line": 19.5,
+   "pick": "UNDER",
+   "conf": "Moderate",
+   "pts": 10.0,
+   "won": true
+  },
+  {
+   "day": "2027-01-01",
+   "player": "Paul George",
+   "team": "BOS",
+   "opp": "UTAH",
+   "line": 22.5,
+   "pick": "OVER",
+   "conf": "Coin flip",
+   "pts": 33.0,
+   "won": true
+  },
+  {
+   "day": "2027-01-01",
+   "player": "Neemias Queta",
+   "team": "BOS",
+   "opp": "UTAH",
+   "line": 13.5,
+   "pick": "UNDER",
+   "conf": "Lean",
+   "pts": 4.0,
+   "won": true
+  },
+  {
+   "day": "2027-01-01",
+   "player": "Mo Bamba",
+   "team": "UTAH",
+   "opp": "BOS",
+   "line": 6.5,
+   "pick": "UNDER",
+   "conf": "Strong",
+   "pts": 10.0,
+   "won": false
+  },
+  {
+   "day": "2027-01-01",
+   "player": "Luka Garza",
+   "team": "BOS",
+   "opp": "UTAH",
+   "line": 7.5,
+   "pick": "UNDER",
+   "conf": "Strong",
+   "pts": 11.0,
+   "won": false
+  },
+  {
+   "day": "2027-01-01",
+   "player": "Lauri Markkanen",
+   "team": "UTAH",
+   "opp": "BOS",
+   "line": 19.5,
+   "pick": "OVER",
+   "conf": "Lean",
+   "pts": 12.0,
+   "won": false
+  },
+  {
+   "day": "2027-01-01",
+   "player": "Keyonte George",
+   "team": "UTAH",
+   "opp": "BOS",
+   "line": 18.5,
+   "pick": "OVER",
+   "conf": "Coin flip",
+   "pts": 14.0,
+   "won": false
+  },
+  {
+   "day": "2027-01-01",
+   "player": "Josh Okogie",
+   "team": "UTAH",
+   "opp": "BOS",
+   "line": 5.5,
+   "pick": "UNDER",
+   "conf": "Moderate",
+   "pts": 8.0,
+   "won": false
+  },
+  {
+   "day": "2027-01-01",
+   "player": "Jaren Jackson Jr.",
+   "team": "UTAH",
+   "opp": "BOS",
+   "line": 11.5,
+   "pick": "OVER",
+   "conf": "Lean",
+   "pts": 10.0,
+   "won": false
+  },
+  {
+   "day": "2027-01-01",
+   "player": "Derrick White",
+   "team": "BOS",
+   "opp": "UTAH",
+   "line": 16.5,
+   "pick": "UNDER",
+   "conf": "Lean",
+   "pts": 28.0,
+   "won": false
+  },
+  {
+   "day": "2027-01-01",
+   "player": "Cam Thomas",
+   "team": "UTAH",
+   "opp": "BOS",
+   "line": 12.5,
+   "pick": "UNDER",
+   "conf": "Moderate",
+   "pts": 17.0,
+   "won": false
+  },
+  {
+   "day": "2027-01-01",
+   "player": "Brice Sensabaugh",
+   "team": "UTAH",
+   "opp": "BOS",
+   "line": 12.5,
+   "pick": "UNDER",
+   "conf": "Moderate",
+   "pts": 9.0,
+   "won": true
+  },
+  {
+   "day": "2027-01-01",
+   "player": "Baylor Scheierman",
+   "team": "BOS",
+   "opp": "UTAH",
+   "line": 9.5,
+   "pick": "UNDER",
+   "conf": "Moderate",
+   "pts": 4.0,
+   "won": true
+  },
+  {
+   "day": "2027-01-01",
+   "player": "Zaccharie Risacher",
+   "team": "DAL",
+   "opp": "HOU",
+   "line": 12.5,
+   "pick": "OVER",
+   "conf": "Coin flip",
+   "pts": 15.0,
+   "won": true
+  },
+  {
+   "day": "2027-01-01",
+   "player": "Tari Eason",
+   "team": "HOU",
+   "opp": "DAL",
+   "line": 8.5,
+   "pick": "OVER",
+   "conf": "Moderate",
+   "pts": 15.0,
+   "won": true
+  },
+  {
+   "day": "2027-01-01",
+   "player": "Santi Aldama",
+   "team": "DAL",
+   "opp": "HOU",
+   "line": 14.5,
+   "pick": "UNDER",
+   "conf": "Moderate",
+   "pts": 23.0,
+   "won": false
+  },
+  {
+   "day": "2027-01-01",
+   "player": "Naji Marshall",
+   "team": "DAL",
+   "opp": "HOU",
+   "line": 15.5,
+   "pick": "UNDER",
+   "conf": "Moderate",
+   "pts": 14.0,
+   "won": true
+  },
+  {
+   "day": "2027-01-01",
+   "player": "Morez Johnson Jr.",
+   "team": "DAL",
+   "opp": "HOU",
+   "line": 12.5,
+   "pick": "UNDER",
+   "conf": "Lean",
+   "pts": 8.0,
+   "won": true
+  },
+  {
+   "day": "2027-01-01",
+   "player": "Max Christie",
+   "team": "DAL",
+   "opp": "HOU",
+   "line": 11.5,
+   "pick": "UNDER",
+   "conf": "Moderate",
+   "pts": 5.0,
+   "won": true
+  },
+  {
+   "day": "2027-01-01",
+   "player": "Kevin Durant",
+   "team": "HOU",
+   "opp": "DAL",
+   "line": 20.5,
+   "pick": "UNDER",
+   "conf": "Coin flip",
+   "pts": 18.0,
+   "won": true
+  },
+  {
+   "day": "2027-01-01",
+   "player": "Jabari Smith Jr.",
+   "team": "HOU",
+   "opp": "DAL",
+   "line": 13.5,
+   "pick": "OVER",
+   "conf": "Coin flip",
+   "pts": 18.0,
+   "won": true
+  },
+  {
+   "day": "2027-01-01",
+   "player": "Fred VanVleet",
+   "team": "HOU",
+   "opp": "DAL",
+   "line": 10.5,
+   "pick": "UNDER",
+   "conf": "Lean",
+   "pts": 2.0,
+   "won": true
+  },
+  {
+   "day": "2027-01-01",
+   "player": "Amen Thompson",
+   "team": "HOU",
+   "opp": "DAL",
+   "line": 15.5,
+   "pick": "UNDER",
+   "conf": "Coin flip",
+   "pts": 16.0,
+   "won": false
+  },
+  {
+   "day": "2027-01-01",
+   "player": "Alperen Sengun",
+   "team": "HOU",
+   "opp": "DAL",
+   "line": 21.5,
+   "pick": "UNDER",
+   "conf": "Lean",
+   "pts": 21.0,
+   "won": true
+  },
+  {
+   "day": "2027-01-01",
+   "player": "Tyrese Maxey",
+   "team": "PHI",
+   "opp": "MIL",
+   "line": 23.5,
+   "pick": "UNDER",
+   "conf": "Coin flip",
+   "pts": 28.0,
+   "won": false
+  },
+  {
+   "day": "2027-01-01",
+   "player": "Tyler Herro",
+   "team": "MIL",
+   "opp": "PHI",
+   "line": 20.5,
+   "pick": "UNDER",
+   "conf": "Moderate",
+   "pts": 35.0,
+   "won": false
+  },
+  {
+   "day": "2027-01-01",
+   "player": "LeBron James",
+   "team": "PHI",
+   "opp": "MIL",
+   "line": 16.5,
+   "pick": "OVER",
+   "conf": "Lean",
+   "pts": 17.0,
+   "won": true
+  },
+  {
+   "day": "2027-01-01",
+   "player": "Kel'el Ware",
+   "team": "MIL",
+   "opp": "PHI",
+   "line": 16.5,
+   "pick": "UNDER",
+   "conf": "Moderate",
+   "pts": 17.0,
+   "won": false
+  },
+  {
+   "day": "2027-01-01",
+   "player": "Joel Embiid",
+   "team": "PHI",
+   "opp": "MIL",
+   "line": 21.5,
+   "pick": "UNDER",
+   "conf": "Lean",
+   "pts": 26.0,
+   "won": false
+  },
+  {
+   "day": "2027-01-01",
+   "player": "Jaylen Brown",
+   "team": "PHI",
+   "opp": "MIL",
+   "line": 20.5,
+   "pick": "OVER",
+   "conf": "Coin flip",
+   "pts": 30.0,
+   "won": true
+  },
+  {
+   "day": "2027-01-01",
+   "player": "Brayden Burries",
+   "team": "MIL",
+   "opp": "PHI",
+   "line": 17.5,
+   "pick": "UNDER",
+   "conf": "Coin flip",
+   "pts": 8.0,
+   "won": true
+  },
+  {
+   "day": "2027-01-01",
+   "player": "Anfernee Simons",
+   "team": "PHI",
+   "opp": "MIL",
+   "line": 8.5,
+   "pick": "UNDER",
+   "conf": "Coin flip",
+   "pts": 0.0,
+   "won": true
+  },
+  {
+   "day": "2027-01-01",
+   "player": "AJ Green",
+   "team": "MIL",
+   "opp": "PHI",
+   "line": 9.5,
+   "pick": "UNDER",
+   "conf": "Lean",
+   "pts": 12.0,
+   "won": false
+  },
+  {
+   "day": "2027-01-01",
+   "player": "Wendell Carter Jr.",
+   "team": "ORL",
+   "opp": "DET",
+   "line": 10.5,
+   "pick": "UNDER",
+   "conf": "Moderate",
+   "pts": 20.0,
+   "won": false
+  },
+  {
+   "day": "2027-01-01",
+   "player": "Tristan da Silva",
+   "team": "ORL",
+   "opp": "DET",
+   "line": 12.5,
+   "pick": "OVER",
+   "conf": "Coin flip",
+   "pts": 7.0,
+   "won": false
+  },
+  {
+   "day": "2027-01-01",
+   "player": "RJ Barrett",
+   "team": "TOR",
+   "opp": "LAC",
+   "line": 22.5,
+   "pick": "UNDER",
+   "conf": "Lean",
+   "pts": 25.0,
+   "won": false
+  },
+  {
+   "day": "2027-01-01",
+   "player": "Paul Reed",
+   "team": "DET",
+   "opp": "ORL",
+   "line": 9.5,
+   "pick": "UNDER",
+   "conf": "Lean",
+   "pts": 2.0,
+   "won": true
+  },
+  {
+   "day": "2027-01-01",
+   "player": "Nikola Vucevic",
+   "team": "ORL",
+   "opp": "DET",
+   "line": 9.5,
+   "pick": "UNDER",
+   "conf": "Strong",
+   "pts": 15.0,
+   "won": false
+  },
+  {
+   "day": "2027-01-01",
+   "player": "Max Strus",
+   "team": "LAC",
+   "opp": "TOR",
+   "line": 8.5,
+   "pick": "UNDER",
+   "conf": "Lean",
+   "pts": 9.0,
+   "won": false
+  },
+  {
+   "day": "2027-01-01",
+   "player": "Kobe Sanders",
+   "team": "LAC",
+   "opp": "TOR",
+   "line": 8.5,
+   "pick": "UNDER",
+   "conf": "Moderate",
+   "pts": 2.0,
+   "won": true
+  },
+  {
+   "day": "2027-01-01",
+   "player": "Kevin Porter Jr.",
+   "team": "ORL",
+   "opp": "DET",
+   "line": 11.5,
+   "pick": "UNDER",
+   "conf": "Lean",
+   "pts": 20.0,
+   "won": false
+  },
+  {
+   "day": "2027-01-01",
+   "player": "Kevin Huerter",
+   "team": "DET",
+   "opp": "ORL",
+   "line": 9.5,
+   "pick": "UNDER",
+   "conf": "Coin flip",
+   "pts": 14.0,
+   "won": false
+  },
+  {
+   "day": "2027-01-01",
+   "player": "Keaton Wagler",
+   "team": "LAC",
+   "opp": "TOR",
+   "line": 15.5,
+   "pick": "UNDER",
+   "conf": "Moderate",
+   "pts": 27.0,
+   "won": false
+  },
+  {
+   "day": "2027-01-01",
+   "player": "Jalen Suggs",
+   "team": "ORL",
+   "opp": "DET",
+   "line": 13.5,
+   "pick": "UNDER",
+   "conf": "Strong",
+   "pts": 12.0,
+   "won": true
+  },
+  {
+   "day": "2027-01-01",
+   "player": "Jalen Duren",
+   "team": "DET",
+   "opp": "ORL",
+   "line": 11.5,
+   "pick": "OVER",
+   "conf": "Moderate",
+   "pts": 13.0,
+   "won": true
+  },
+  {
+   "day": "2027-01-01",
+   "player": "Ja'Kobe Walter",
+   "team": "TOR",
+   "opp": "LAC",
+   "line": 12.5,
+   "pick": "UNDER",
+   "conf": "Moderate",
+   "pts": 18.0,
+   "won": false
+  },
+  {
+   "day": "2027-01-01",
+   "player": "Isaiah Joe",
+   "team": "DET",
+   "opp": "ORL",
+   "line": 15.5,
+   "pick": "UNDER",
+   "conf": "Coin flip",
+   "pts": 14.0,
+   "won": true
+  },
+  {
+   "day": "2027-01-01",
+   "player": "Immanuel Quickley",
+   "team": "TOR",
+   "opp": "LAC",
+   "line": 18.5,
+   "pick": "UNDER",
+   "conf": "Moderate",
+   "pts": 19.0,
+   "won": false
+  },
+  {
+   "day": "2027-01-01",
+   "player": "Duncan Robinson",
+   "team": "DET",
+   "opp": "ORL",
+   "line": 13.5,
+   "pick": "UNDER",
+   "conf": "Lean",
+   "pts": 10.0,
+   "won": true
+  },
+  {
+   "day": "2027-01-01",
+   "player": "Desmond Bane",
+   "team": "ORL",
+   "opp": "DET",
+   "line": 18.5,
+   "pick": "OVER",
+   "conf": "Moderate",
+   "pts": 20.0,
+   "won": true
+  },
+  {
+   "day": "2027-01-01",
+   "player": "Daniss Jenkins",
+   "team": "DET",
+   "opp": "ORL",
+   "line": 13.5,
+   "pick": "OVER",
+   "conf": "Coin flip",
+   "pts": 25.0,
+   "won": true
+  },
+  {
+   "day": "2027-01-01",
+   "player": "Collin Murray-Boyles",
+   "team": "TOR",
+   "opp": "LAC",
+   "line": 15.5,
+   "pick": "OVER",
+   "conf": "Coin flip",
+   "pts": 28.0,
+   "won": true
+  },
+  {
+   "day": "2027-01-01",
+   "player": "Brook Lopez",
+   "team": "LAC",
+   "opp": "TOR",
+   "line": 10.5,
+   "pick": "UNDER",
+   "conf": "Lean",
+   "pts": 0.0,
+   "won": true
+  },
+  {
+   "day": "2027-01-01",
+   "player": "Brandon Ingram",
+   "team": "LAC",
+   "opp": "TOR",
+   "line": 17.5,
+   "pick": "UNDER",
+   "conf": "Lean",
+   "pts": 8.0,
+   "won": true
+  },
+  {
+   "day": "2027-01-01",
+   "player": "Ausar Thompson",
+   "team": "DET",
+   "opp": "ORL",
+   "line": 11.5,
+   "pick": "UNDER",
+   "conf": "Lean",
+   "pts": 14.0,
+   "won": false
+  },
+  {
+   "day": "2027-01-01",
+   "player": "Anthony Black",
+   "team": "ORL",
+   "opp": "DET",
+   "line": 12.5,
+   "pick": "UNDER",
+   "conf": "Lean",
+   "pts": 6.0,
+   "won": true
+  },
+  {
+   "day": "2027-01-01",
+   "player": "Aaron Gordon",
+   "team": "LAC",
+   "opp": "TOR",
+   "line": 13.5,
+   "pick": "UNDER",
+   "conf": "Lean",
+   "pts": 9.0,
+   "won": true
+  },
+  {
+   "day": "2027-01-01",
+   "player": "Victor Wembanyama",
+   "team": "SA",
+   "opp": "WSH",
+   "line": 30.5,
+   "pick": "UNDER",
+   "conf": "Lean",
+   "pts": 24.0,
+   "won": true
+  },
+  {
+   "day": "2027-01-01",
+   "player": "Tre Johnson",
+   "team": "WSH",
+   "opp": "SA",
+   "line": 11.5,
+   "pick": "UNDER",
+   "conf": "Moderate",
+   "pts": 21.0,
+   "won": false
+  },
+  {
+   "day": "2027-01-01",
+   "player": "Trae Young",
+   "team": "WSH",
+   "opp": "SA",
+   "line": 17.5,
+   "pick": "UNDER",
+   "conf": "Moderate",
+   "pts": 14.0,
+   "won": true
+  },
+  {
+   "day": "2027-01-01",
+   "player": "Tobias Harris",
+   "team": "SA",
+   "opp": "WSH",
+   "line": 10.5,
+   "pick": "OVER",
+   "conf": "Coin flip",
+   "pts": 18.0,
+   "won": true
+  },
+  {
+   "day": "2027-01-01",
+   "player": "Harrison Barnes",
+   "team": "SA",
+   "opp": "WSH",
+   "line": 5.5,
+   "pick": "UNDER",
+   "conf": "Moderate",
+   "pts": 7.0,
+   "won": false
+  },
+  {
+   "day": "2027-01-01",
+   "player": "Dylan Harper",
+   "team": "SA",
+   "opp": "WSH",
+   "line": 21.5,
+   "pick": "UNDER",
+   "conf": "Lean",
+   "pts": 21.0,
+   "won": true
+  },
+  {
+   "day": "2027-01-01",
+   "player": "Devin Vassell",
+   "team": "SA",
+   "opp": "WSH",
+   "line": 13.5,
+   "pick": "OVER",
+   "conf": "Coin flip",
+   "pts": 19.0,
+   "won": true
+  },
+  {
+   "day": "2027-01-01",
+   "player": "Carter Bryant",
+   "team": "SA",
+   "opp": "WSH",
+   "line": 9.5,
+   "pick": "UNDER",
+   "conf": "Moderate",
+   "pts": 10.0,
+   "won": false
+  },
+  {
+   "day": "2027-01-01",
+   "player": "Bub Carrington",
+   "team": "WSH",
+   "opp": "SA",
+   "line": 7.5,
+   "pick": "UNDER",
+   "conf": "Moderate",
+   "pts": 8.0,
+   "won": false
+  },
+  {
+   "day": "2027-01-01",
+   "player": "Bilal Coulibaly",
+   "team": "WSH",
+   "opp": "SA",
+   "line": 8.5,
+   "pick": "UNDER",
+   "conf": "Lean",
+   "pts": 16.0,
+   "won": false
+  },
+  {
+   "day": "2027-01-01",
+   "player": "Alex Sarr",
+   "team": "WSH",
+   "opp": "SA",
+   "line": 12.5,
+   "pick": "UNDER",
+   "conf": "Moderate",
+   "pts": 2.0,
+   "won": true
+  },
+  {
+   "day": "2027-01-01",
+   "player": "AJ Dybantsa",
+   "team": "WSH",
+   "opp": "SA",
+   "line": 17.5,
+   "pick": "OVER",
+   "conf": "Coin flip",
+   "pts": 23.0,
+   "won": true
+  },
   {
    "day": "2026-12-31",
    "player": "Ryan Dunn",
@@ -65351,14 +66132,14 @@
  },
  "learning": {
   "active": false,
-  "trained_on": 5941,
-  "holdout": 1189,
-  "base_log_loss": 0.7014,
-  "learned_log_loss": 0.69613,
+  "trained_on": 6012,
+  "holdout": 1203,
+  "base_log_loss": 0.70324,
+  "learned_log_loss": 0.69701,
   "coin_log_loss": 0.69315,
-  "live_log_loss": 0.7014,
+  "live_log_loss": 0.70324,
   "gate": "failed",
-  "reason": "New weights didn't clearly beat a coin flip and the live model on the newest 1189 picks (gain vs coin -0.0030 against margin 0.0039; vs live +0.0053 against 0.0037), so learning is off and picks come from the base model.",
+  "reason": "New weights didn't clearly beat a coin flip and the live model on the newest 1203 picks (gain vs coin -0.0039 against margin 0.0040; vs live +0.0062 against 0.0038), so learning is off and picks come from the base model.",
   "weights": {
    "edge": 0.0,
    "stats_edge": 0.0,
@@ -65366,6 +66147,6 @@
    "listed": 0.0
   },
   "bias": 0.0,
-  "updated": "2027-01-01T18:07:05+00:00"
+  "updated": "2027-01-02T16:52:43+00:00"
  }
 }

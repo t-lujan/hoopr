@@ -1,5 +1,5 @@
 {
- "trained_on": 5941,
+ "trained_on": 6012,
  "active": false,
  "bias": 0.0,
  "weights": {
@@ -14,14 +14,14 @@
   "hit_rate",
   "listed"
  ],
- "holdout": 1189,
+ "holdout": 1203,
  "coin_log_loss": 0.69315,
- "live_log_loss": 0.7014,
- "learned_log_loss": 0.69613,
- "base_log_loss": 0.7014,
- "margin_vs_coin": 0.00389,
- "margin_vs_live": 0.0037,
+ "live_log_loss": 0.70324,
+ "learned_log_loss": 0.69701,
+ "base_log_loss": 0.70324,
+ "margin_vs_coin": 0.00401,
+ "margin_vs_live": 0.00384,
  "gate": "failed",
- "reason": "New weights didn't clearly beat a coin flip and the live model on the newest 1189 picks (gain vs coin -0.0030 against margin 0.0039; vs live +0.0053 against 0.0037), so learning is off and picks come from the base model.",
- "updated": "2027-01-01T18:07:05+00:00"
+ "reason": "New weights didn't clearly beat a coin flip and the live model on the newest 1203 picks (gain vs coin -0.0039 against margin 0.0040; vs live +0.0062 against 0.0038), so learning is off and picks come from the base model.",
+ "updated": "2027-01-02T16:52:43+00:00"
 }
